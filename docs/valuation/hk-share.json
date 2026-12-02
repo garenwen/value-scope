@@ -3,157 +3,157 @@
     "symbol": "00001",
     "market": "HK",
     "name": "长和",
-    "pe": 6.64,
-    "pb": 0.43,
+    "pe": 6.77,
+    "pb": 0.44,
     "roe": 4.6967757312,
-    "dividendYield": 6.64,
-    "marketCap": 2508.68,
+    "dividendYield": 6.77,
+    "marketCap": 2556.55,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00002",
     "market": "HK",
     "name": "中电控股",
-    "pe": 18.31,
-    "pb": 1.8,
+    "pe": 18.1,
+    "pb": 1.78,
     "roe": 5.5000183426,
-    "dividendYield": 18.31,
-    "marketCap": 1984.53,
+    "dividendYield": 18.1,
+    "marketCap": 1961.79,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00003",
     "market": "HK",
     "name": "香港中华煤气",
-    "pe": 21.3,
+    "pe": 21.24,
     "pb": 2.25,
     "roe": 6.0920679946,
-    "dividendYield": 21.3,
-    "marketCap": 1355.64,
+    "dividendYield": 21.24,
+    "marketCap": 1351.91,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00004",
     "market": "HK",
     "name": "九龙仓集团",
-    "pe": -153.43,
-    "pb": 0.46,
+    "pe": -157.21,
+    "pb": 0.47,
     "roe": 0.0327246324,
-    "dividendYield": -153.43,
-    "marketCap": 670.49,
+    "dividendYield": -157.21,
+    "marketCap": 686.99,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00005",
     "market": "HK",
     "name": "汇丰控股",
-    "pe": 10.79,
+    "pe": 10.8,
     "pb": 1.46,
     "roe": 11.0205531591,
-    "dividendYield": 10.79,
-    "marketCap": 22338.7,
+    "dividendYield": 10.8,
+    "marketCap": 22355.55,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00006",
     "market": "HK",
     "name": "电能实业",
-    "pe": 7.69,
-    "pb": 1.33,
+    "pe": 7.87,
+    "pb": 1.37,
     "roe": 15.170101364399999,
-    "dividendYield": 7.69,
-    "marketCap": 1376.69,
+    "dividendYield": 7.87,
+    "marketCap": 1408.66,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00008",
     "market": "HK",
     "name": "电讯盈科",
-    "pe": -465.33,
-    "pb": -9.29,
+    "pe": -460.72,
+    "pb": -9.2,
     "roe": 8.9421675036,
-    "dividendYield": -465.33,
-    "marketCap": 390.87,
+    "dividendYield": -460.72,
+    "marketCap": 387.0,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00010",
     "market": "HK",
     "name": "恒隆集团",
-    "pe": 11.03,
+    "pe": 11.05,
     "pb": 0.15,
     "roe": 0.7416244159,
-    "dividendYield": 11.03,
-    "marketCap": 156.59,
+    "dividendYield": 11.05,
+    "marketCap": 156.86,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00012",
     "market": "HK",
     "name": "恒基地产",
-    "pe": 20.31,
+    "pe": 20.53,
     "pb": 0.43,
     "roe": 1.2623086669,
-    "dividendYield": 20.31,
-    "marketCap": 1388.51,
+    "dividendYield": 20.53,
+    "marketCap": 1403.03,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00013",
     "market": "HK",
     "name": "和黄医药",
-    "pe": 192.59,
-    "pb": 2.13,
+    "pe": 190.03,
+    "pb": 2.1,
     "roe": 1.2749019291,
-    "dividendYield": 192.59,
-    "marketCap": 210.41,
+    "dividendYield": 190.03,
+    "marketCap": 207.62,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00014",
     "market": "HK",
     "name": "希慎兴业",
-    "pe": 49.68,
+    "pe": 50.46,
     "pb": 0.24,
     "roe": 0.11166775019999998,
-    "dividendYield": 49.68,
-    "marketCap": 155.49,
+    "dividendYield": 50.46,
+    "marketCap": 157.95,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00016",
     "market": "HK",
     "name": "新鸿基地产",
-    "pe": 14.76,
+    "pe": 14.89,
     "pb": 0.5,
     "roe": 3.4232660988,
-    "dividendYield": 14.76,
-    "marketCap": 3161.48,
+    "dividendYield": 14.89,
+    "marketCap": 3190.46,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00017",
@@ -163,88 +163,88 @@
     "pb": 0.03,
     "roe": -17.9604311325,
     "dividendYield": -0.17,
-    "marketCap": 46.94,
+    "marketCap": 48.7,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00018",
     "market": "HK",
     "name": "东方传媒集团",
-    "pe": 25.02,
-    "pb": 0.25,
+    "pe": 27.29,
+    "pb": 0.28,
     "roe": 0.287474222,
-    "dividendYield": 25.02,
-    "marketCap": 4.22,
+    "dividendYield": 27.29,
+    "marketCap": 4.6,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00019",
     "market": "HK",
     "name": "太古股份公司A",
-    "pe": 9.35,
-    "pb": 0.31,
+    "pe": 9.47,
+    "pb": 0.32,
     "roe": 2.5742781353999997,
-    "dividendYield": 9.35,
-    "marketCap": 831.18,
+    "dividendYield": 9.47,
+    "marketCap": 842.09,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00020",
     "market": "HK",
     "name": "商汤-W",
-    "pe": 128.66,
-    "pb": 1.35,
+    "pe": 119.97,
+    "pb": 1.26,
     "roe": 2.1374386945,
-    "dividendYield": 128.66,
-    "marketCap": 469.43,
+    "dividendYield": 119.97,
+    "marketCap": 437.71,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00021",
     "market": "HK",
     "name": "大中华控股",
-    "pe": -1.25,
-    "pb": 0.29,
+    "pe": -1.14,
+    "pb": 0.26,
     "roe": -6.3153722179,
-    "dividendYield": -1.25,
-    "marketCap": 1.79,
+    "dividendYield": -1.14,
+    "marketCap": 1.63,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00022",
     "market": "HK",
     "name": "茂盛控股",
-    "pe": -13.94,
-    "pb": 0.29,
+    "pe": -14.31,
+    "pb": 0.3,
     "roe": 0.6161015778,
-    "dividendYield": -13.94,
-    "marketCap": 0.74,
+    "dividendYield": -14.31,
+    "marketCap": 0.76,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00023",
     "market": "HK",
     "name": "东亚银行",
-    "pe": 12.42,
+    "pe": 12.63,
     "pb": 0.41,
     "roe": 2.2734971957999996,
-    "dividendYield": 12.42,
-    "marketCap": 436.11,
+    "dividendYield": 12.63,
+    "marketCap": 443.28,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00025",
@@ -257,72 +257,72 @@
     "marketCap": 13.26,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00026",
     "market": "HK",
     "name": "中华汽车",
-    "pe": -21.58,
+    "pe": -21.64,
     "pb": 0.4,
     "roe": -1.80503032,
-    "dividendYield": -21.58,
-    "marketCap": 25.93,
+    "dividendYield": -21.64,
+    "marketCap": 26.0,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00027",
     "market": "HK",
     "name": "银河娱乐",
-    "pe": 13.73,
-    "pb": 1.74,
+    "pe": 13.36,
+    "pb": 1.69,
     "roe": 6.2950651365,
-    "dividendYield": 13.73,
-    "marketCap": 1471.15,
+    "dividendYield": 13.36,
+    "marketCap": 1431.67,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00028",
     "market": "HK",
     "name": "天安",
-    "pe": -4.3,
+    "pe": -4.31,
     "pb": 0.15,
     "roe": -1.5511206139,
-    "dividendYield": -4.3,
-    "marketCap": 43.98,
+    "dividendYield": -4.31,
+    "marketCap": 44.06,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00029",
     "market": "HK",
     "name": "达力集团",
-    "pe": -29.53,
+    "pe": -29.72,
     "pb": 0.25,
     "roe": -0.8485598458,
-    "dividendYield": -29.53,
-    "marketCap": 18.65,
+    "dividendYield": -29.72,
+    "marketCap": 18.77,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00030",
     "market": "HK",
     "name": "云白国际",
-    "pe": 303.61,
-    "pb": 4.21,
+    "pe": 361.25,
+    "pb": 5.01,
     "roe": 0.7520478449,
-    "dividendYield": 303.61,
-    "marketCap": 14.86,
+    "dividendYield": 361.25,
+    "marketCap": 17.69,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00031",
@@ -335,20 +335,20 @@
     "marketCap": 11.88,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00032",
     "market": "HK",
     "name": "港通控股",
-    "pe": 3.74,
+    "pe": 3.77,
     "pb": 0.27,
     "roe": 4.9233214493999995,
-    "dividendYield": 3.74,
-    "marketCap": 22.77,
+    "dividendYield": 3.77,
+    "marketCap": 22.96,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00033",
@@ -361,33 +361,33 @@
     "marketCap": 2.23,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00034",
     "market": "HK",
     "name": "九龙建业",
-    "pe": 33.73,
+    "pe": 33.97,
     "pb": 0.26,
     "roe": 0.745764884,
-    "dividendYield": 33.73,
-    "marketCap": 46.11,
+    "dividendYield": 33.97,
+    "marketCap": 46.44,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00035",
     "market": "HK",
     "name": "远东发展",
-    "pe": 64.43,
-    "pb": 0.21,
+    "pe": 61.63,
+    "pb": 0.2,
     "roe": 2.5642733612999997,
-    "dividendYield": 64.43,
-    "marketCap": 21.11,
+    "dividendYield": 61.63,
+    "marketCap": 20.19,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00036",
@@ -400,20 +400,20 @@
     "marketCap": 0.9,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00037",
     "market": "HK",
     "name": "远东酒店实业",
-    "pe": 111.64,
-    "pb": 1.06,
+    "pe": 115.68,
+    "pb": 1.09,
     "roe": 0.5213317021,
-    "dividendYield": 111.64,
-    "marketCap": 3.12,
+    "dividendYield": 115.68,
+    "marketCap": 3.24,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00038",
@@ -423,10 +423,10 @@
     "pb": 0.9,
     "roe": 13.0982930546,
     "dividendYield": 8.47,
-    "marketCap": 87.76,
+    "marketCap": 87.81,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00039",
@@ -439,7 +439,7 @@
     "marketCap": 3.62,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00040",
@@ -452,124 +452,124 @@
     "marketCap": 5.87,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00041",
     "market": "HK",
     "name": "鹰君",
-    "pe": -38.01,
+    "pe": -38.53,
     "pb": 0.2,
     "roe": 0.6278976855,
-    "dividendYield": -38.01,
-    "marketCap": 103.09,
+    "dividendYield": -38.53,
+    "marketCap": 104.52,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00042",
     "market": "HK",
     "name": "东北电气",
-    "pe": -1.58,
-    "pb": -0.44,
+    "pe": -1.76,
+    "pb": -0.49,
     "roe": 0.7412538162,
-    "dividendYield": -1.58,
-    "marketCap": 1.4,
+    "dividendYield": -1.76,
+    "marketCap": 1.55,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00045",
     "market": "HK",
     "name": "大酒店",
-    "pe": 12.74,
+    "pe": 12.78,
     "pb": 0.22,
     "roe": 0.06351924219999999,
-    "dividendYield": 12.74,
-    "marketCap": 80.51,
+    "dividendYield": 12.78,
+    "marketCap": 80.76,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00046",
     "market": "HK",
     "name": "科联系统",
-    "pe": 13.41,
-    "pb": 0.57,
+    "pe": 13.64,
+    "pb": 0.58,
     "roe": 4.3291173299,
-    "dividendYield": 13.41,
-    "marketCap": 2.87,
+    "dividendYield": 13.64,
+    "marketCap": 2.92,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00048",
     "market": "HK",
     "name": "中国汽车内饰",
-    "pe": -8.06,
-    "pb": 0.9,
+    "pe": -8.24,
+    "pb": 0.93,
     "roe": -1.5630494885,
-    "dividendYield": -8.06,
-    "marketCap": 1.9,
+    "dividendYield": -8.24,
+    "marketCap": 1.95,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00050",
     "market": "HK",
     "name": "香港小轮(集团)",
-    "pe": 5.57,
+    "pe": 5.61,
     "pb": 0.22,
     "roe": 1.0882452999,
-    "dividendYield": 5.57,
-    "marketCap": 16.34,
+    "dividendYield": 5.61,
+    "marketCap": 16.44,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00051",
     "market": "HK",
     "name": "海港企业",
-    "pe": -46.92,
-    "pb": 0.36,
+    "pe": -47.19,
+    "pb": 0.37,
     "roe": -0.5459569227,
-    "dividendYield": -46.92,
-    "marketCap": 54.89,
+    "dividendYield": -47.19,
+    "marketCap": 55.21,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00052",
     "market": "HK",
     "name": "大快活集团",
-    "pe": 13.34,
+    "pe": 13.35,
     "pb": 1.22,
     "roe": 4.9322962543,
-    "dividendYield": 13.34,
+    "dividendYield": 13.35,
     "marketCap": 8.19,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00053",
     "market": "HK",
     "name": "国浩集团",
-    "pe": 6.51,
+    "pe": 6.53,
     "pb": 0.3,
     "roe": 4.6069359106,
-    "dividendYield": 6.51,
-    "marketCap": 209.28,
+    "dividendYield": 6.53,
+    "marketCap": 209.77,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00055",
@@ -582,7 +582,7 @@
     "marketCap": 0.33,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00057",
@@ -595,7 +595,7 @@
     "marketCap": 9.14,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00058",
@@ -608,7 +608,7 @@
     "marketCap": 1.03,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00059",
@@ -621,150 +621,150 @@
     "marketCap": 0.84,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00060",
     "market": "HK",
     "name": "香港食品投资",
-    "pe": 257.21,
-    "pb": 0.24,
+    "pe": 265.01,
+    "pb": 0.25,
     "roe": 2.328557847,
-    "dividendYield": 257.21,
-    "marketCap": 1.27,
+    "dividendYield": 265.01,
+    "marketCap": 1.3,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00061",
     "market": "HK",
     "name": "绿领控股",
     "pe": 0.04,
-    "pb": -0.05,
+    "pb": -0.04,
     "roe": 9.376177236,
     "dividendYield": 0.04,
-    "marketCap": 0.24,
+    "marketCap": 0.22,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00062",
     "market": "HK",
     "name": "载通",
-    "pe": 19.45,
+    "pe": 19.39,
     "pb": 0.27,
     "roe": 0.1475932634,
-    "dividendYield": 19.45,
-    "marketCap": 45.35,
+    "dividendYield": 19.39,
+    "marketCap": 45.22,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00063",
     "market": "HK",
     "name": "中亚烯谷集团",
-    "pe": 18.83,
-    "pb": 0.43,
+    "pe": 22.15,
+    "pb": 0.5,
     "roe": 0.6953482098,
-    "dividendYield": 18.83,
-    "marketCap": 2.16,
+    "dividendYield": 22.15,
+    "marketCap": 2.54,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00065",
     "market": "HK",
-    "name": "弘海高新(五千)",
-    "pe": -12.11,
-    "pb": 0.76,
+    "name": "弘海高新资源",
+    "pe": -12.68,
+    "pb": 0.8,
     "roe": -9.3502226696,
-    "dividendYield": -12.11,
-    "marketCap": 6.19,
+    "dividendYield": -12.68,
+    "marketCap": 6.48,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00066",
     "market": "HK",
     "name": "港铁公司",
-    "pe": 8.69,
+    "pe": 8.66,
     "pb": 0.97,
     "roe": 8.0062750795,
-    "dividendYield": 8.69,
-    "marketCap": 1984.47,
+    "dividendYield": 8.66,
+    "marketCap": 1977.0,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00068",
     "market": "HK",
     "name": "群核科技",
-    "pe": -14.98,
-    "pb": 4.69,
+    "pe": -14.87,
+    "pb": 4.65,
     "roe": 9.42508775,
-    "dividendYield": -14.98,
-    "marketCap": 58.98,
+    "dividendYield": -14.87,
+    "marketCap": 58.55,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00069",
     "market": "HK",
     "name": "香格里拉(亚洲)",
-    "pe": 12.38,
+    "pe": 12.52,
     "pb": 0.33,
     "roe": 1.6658168970000002,
-    "dividendYield": 12.38,
-    "marketCap": 138.26,
+    "dividendYield": 12.52,
+    "marketCap": 139.87,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00070",
     "market": "HK",
     "name": "金粤控股",
-    "pe": -3.77,
-    "pb": 0.09,
+    "pe": -4.2,
+    "pb": 0.1,
     "roe": -2.3346315537,
-    "dividendYield": -3.77,
-    "marketCap": 0.85,
+    "dividendYield": -4.2,
+    "marketCap": 0.95,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00071",
     "market": "HK",
     "name": "美丽华酒店",
-    "pe": 9.96,
+    "pe": 9.86,
     "pb": 0.32,
     "roe": 1.5565629201,
-    "dividendYield": 9.96,
-    "marketCap": 68.44,
+    "dividendYield": 9.86,
+    "marketCap": 67.75,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00072",
     "market": "HK",
     "name": "超媒体控股",
-    "pe": -2.31,
-    "pb": 0.64,
+    "pe": -2.28,
+    "pb": 0.63,
     "roe": -12.0921172101,
-    "dividendYield": -2.31,
-    "marketCap": 1.02,
+    "dividendYield": -2.28,
+    "marketCap": 1.0,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00073",
@@ -777,202 +777,202 @@
     "marketCap": 0.25,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00075",
     "market": "HK",
     "name": "渝太地产",
-    "pe": -0.4,
-    "pb": 0.56,
+    "pe": -0.43,
+    "pb": 0.59,
     "roe": -53.365671897800006,
-    "dividendYield": -0.4,
-    "marketCap": 2.32,
+    "dividendYield": -0.43,
+    "marketCap": 2.44,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00076",
     "market": "HK",
     "name": "谊砾控股",
-    "pe": 0.28,
-    "pb": 0.03,
+    "pe": 0.27,
+    "pb": 0.02,
     "roe": 9.234271142199999,
-    "dividendYield": 0.28,
-    "marketCap": 0.92,
+    "dividendYield": 0.27,
+    "marketCap": 0.89,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00077",
     "market": "HK",
     "name": "进智公共交通",
-    "pe": 4.43,
-    "pb": 3.37,
+    "pe": 4.72,
+    "pb": 3.59,
     "roe": 23.9822900012,
-    "dividendYield": 4.43,
-    "marketCap": 1.26,
+    "dividendYield": 4.72,
+    "marketCap": 1.35,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00078",
     "market": "HK",
     "name": "REGAL INT'L",
-    "pe": -0.75,
+    "pe": -0.78,
     "pb": 0.05,
     "roe": 2.9262239673,
-    "dividendYield": -0.75,
-    "marketCap": 2.74,
+    "dividendYield": -0.78,
+    "marketCap": 2.83,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00079",
     "market": "HK",
     "name": "世纪建业",
-    "pe": -1.02,
-    "pb": 0.18,
+    "pe": -0.92,
+    "pb": 0.16,
     "roe": -8.4860013436,
-    "dividendYield": -1.02,
-    "marketCap": 0.34,
+    "dividendYield": -0.92,
+    "marketCap": 0.31,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00080",
     "market": "HK",
     "name": "CAI控股",
-    "pe": -6.86,
-    "pb": 1.88,
+    "pe": -6.5,
+    "pb": 1.79,
     "roe": -23.1819174307,
-    "dividendYield": -6.86,
-    "marketCap": 6.08,
+    "dividendYield": -6.5,
+    "marketCap": 5.76,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00081",
     "market": "HK",
     "name": "中国海外宏洋集团",
-    "pe": 23.62,
+    "pe": 23.39,
     "pb": 0.26,
     "roe": 1.029351943,
-    "dividendYield": 23.62,
-    "marketCap": 95.21,
+    "dividendYield": 23.39,
+    "marketCap": 94.32,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00082",
     "market": "HK",
     "name": "疯狂体育",
-    "pe": -11.47,
-    "pb": 0.49,
+    "pe": -10.85,
+    "pb": 0.46,
     "roe": -5.2498966953,
-    "dividendYield": -11.47,
-    "marketCap": 3.35,
+    "dividendYield": -10.85,
+    "marketCap": 3.17,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00083",
     "market": "HK",
     "name": "信和置业",
-    "pe": 21.85,
-    "pb": 0.58,
+    "pe": 21.5,
+    "pb": 0.57,
     "roe": 2.673681512,
-    "dividendYield": 21.85,
-    "marketCap": 1002.71,
+    "dividendYield": 21.5,
+    "marketCap": 986.41,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00084",
     "market": "HK",
     "name": "宝光实业",
-    "pe": -1.71,
-    "pb": 0.06,
+    "pe": -1.48,
+    "pb": 0.05,
     "roe": -2.8553642348,
-    "dividendYield": -1.71,
-    "marketCap": 0.55,
+    "dividendYield": -1.48,
+    "marketCap": 0.48,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00085",
     "market": "HK",
     "name": "中电华大科技",
-    "pe": 6.41,
+    "pe": 6.31,
     "pb": 0.52,
     "roe": 4.7404325558,
-    "dividendYield": 6.41,
-    "marketCap": 14.21,
+    "dividendYield": 6.31,
+    "marketCap": 14.01,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00086",
     "market": "HK",
     "name": "新鸿基公司",
-    "pe": 5.34,
+    "pe": 5.36,
     "pb": 0.33,
     "roe": 3.0513188449,
-    "dividendYield": 5.34,
-    "marketCap": 74.46,
+    "dividendYield": 5.36,
+    "marketCap": 74.65,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00087",
     "market": "HK",
     "name": "太古股份公司B",
-    "pe": 4.79,
+    "pe": 4.89,
     "pb": 0.16,
     "roe": 2.5742781353999997,
-    "dividendYield": 4.79,
-    "marketCap": 426.2,
+    "dividendYield": 4.89,
+    "marketCap": 434.46,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00088",
     "market": "HK",
     "name": "TAI CHEUNG HOLD",
-    "pe": -43.74,
+    "pe": -43.9,
     "pb": 0.27,
     "roe": 0.1522859087,
-    "dividendYield": -43.74,
-    "marketCap": 16.8,
+    "dividendYield": -43.9,
+    "marketCap": 16.86,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00089",
     "market": "HK",
     "name": "大生地产",
-    "pe": -74.88,
+    "pe": -75.68,
     "pb": 0.07,
     "roe": 0.6041053863,
-    "dividendYield": -74.88,
-    "marketCap": 5.41,
+    "dividendYield": -75.68,
+    "marketCap": 5.47,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00090",
@@ -985,7 +985,7 @@
     "marketCap": 3.62,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00092",
@@ -998,33 +998,33 @@
     "marketCap": 1.28,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00093",
     "market": "HK",
     "name": "零在科技金融",
-    "pe": 16.57,
-    "pb": 0.83,
+    "pe": 14.56,
+    "pb": 0.73,
     "roe": 4.9839763933,
-    "dividendYield": 16.57,
-    "marketCap": 9.87,
+    "dividendYield": 14.56,
+    "marketCap": 8.67,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00094",
     "market": "HK",
     "name": "绿心集团",
-    "pe": 6.2,
-    "pb": 0.19,
+    "pe": 6.52,
+    "pb": 0.2,
     "roe": -0.7656825923,
-    "dividendYield": 6.2,
-    "marketCap": 1.06,
+    "dividendYield": 6.52,
+    "marketCap": 1.11,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00095",
@@ -1037,7 +1037,7 @@
     "marketCap": 9.05,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00096",
@@ -1050,33 +1050,33 @@
     "marketCap": 2.83,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00097",
     "market": "HK",
     "name": "恒基发展",
-    "pe": -7.36,
+    "pe": -7.43,
     "pb": 0.36,
     "roe": -2.2044088176,
-    "dividendYield": -7.36,
-    "marketCap": 3.53,
+    "dividendYield": -7.43,
+    "marketCap": 3.57,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00098",
     "market": "HK",
     "name": "兴发铝业",
-    "pe": 3.04,
+    "pe": 3.05,
     "pb": 0.25,
     "roe": 2.7197999242,
-    "dividendYield": 3.04,
-    "marketCap": 18.21,
+    "dividendYield": 3.05,
+    "marketCap": 18.3,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00099",
@@ -1089,20 +1089,20 @@
     "marketCap": 5.72,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00100",
     "market": "HK",
     "name": "MINIMAX-W",
-    "pe": -2.83,
-    "pb": 3.39,
+    "pe": -2.74,
+    "pb": 3.28,
     "roe": 55.0126891365,
-    "dividendYield": -2.83,
-    "marketCap": 402.53,
+    "dividendYield": -2.74,
+    "marketCap": 389.49,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00101",
@@ -1115,7 +1115,7 @@
     "marketCap": 316.35,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00103",
@@ -1128,7 +1128,7 @@
     "marketCap": 9.28,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00104",
@@ -1141,7 +1141,7 @@
     "marketCap": 1.64,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00105",
@@ -1154,7 +1154,7 @@
     "marketCap": 18.0,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00106",
@@ -1167,71 +1167,71 @@
     "marketCap": 0.9,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00107",
     "market": "HK",
     "name": "四川成渝高速公路",
-    "pe": 8.19,
+    "pe": 8.16,
     "pb": 0.73,
     "roe": 6.4569972552,
-    "dividendYield": 8.19,
-    "marketCap": 147.7,
+    "dividendYield": 8.16,
+    "marketCap": 147.25,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00108",
     "market": "HK",
     "name": "春雨医疗",
-    "pe": -51.46,
-    "pb": 9.23,
+    "pe": -55.74,
+    "pb": 10.0,
     "roe": -3.3728958218000002,
-    "dividendYield": -51.46,
-    "marketCap": 93.83,
+    "dividendYield": -55.74,
+    "marketCap": 101.63,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00110",
     "market": "HK",
     "name": "中国长远",
-    "pe": -6.7,
-    "pb": -4.64,
+    "pe": -6.6,
+    "pb": -4.57,
     "roe": 31.3287109099,
-    "dividendYield": -6.7,
-    "marketCap": 0.97,
+    "dividendYield": -6.6,
+    "marketCap": 0.96,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00111",
     "market": "HK",
     "name": "信达国际控股",
-    "pe": 3.77,
-    "pb": 0.36,
+    "pe": 3.74,
+    "pb": 0.35,
     "roe": 3.4193490375000004,
-    "dividendYield": 3.77,
-    "marketCap": 3.78,
+    "dividendYield": 3.74,
+    "marketCap": 3.75,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   },
   {
     "symbol": "00113",
     "market": "HK",
     "name": "迪生创建",
-    "pe": 8.45,
-    "pb": 0.56,
+    "pe": 8.23,
+    "pb": 0.54,
     "roe": 3.9649623853,
-    "dividendYield": 8.45,
-    "marketCap": 20.83,
+    "dividendYield": 8.23,
+    "marketCap": 20.27,
     "pePercentile": null,
     "pbPercentile": null,
-    "updateDate": "2026-11-30"
+    "updateDate": "2026-12-02"
   }
 ]
